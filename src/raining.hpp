@@ -2,4 +2,4 @@
 
 #include <string>
 
-std::string hello();
+std::string addBusiness(std::string business);
